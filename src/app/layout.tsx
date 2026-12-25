@@ -15,8 +15,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "RockerCatcher69",
-  description: "Rocket Catching Low-Level Simulation Game ",
+  title: "RocketCatcher69",
+  description: "Fly a rocket booster back from space and catch it in mid-air with the arms of the launch tower.",
 };
 
 export default function RootLayout({

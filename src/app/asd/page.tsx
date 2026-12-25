@@ -5,7 +5,7 @@ import { Text3D, OrbitControls, RoundedBox, Plane } from '@react-three/drei';
 import * as THREE from 'three';
 
 // Product Card Component
-const ProductCard = ({ position = [0, 0, 0] }) => {
+const ProductCard = ({ position = [0, 0, 0] }: { position?: [number, number, number] }) => {
   const cardRef = useRef<THREE.Group>(null!);
   
   // Subtle floating animation
